@@ -1,0 +1,6 @@
+// app global css
+
+// Мягкий фон страниц в светлой теме, чтобы карточки отделялись от фона
+body.body--light .q-page {
+  background: #f5f6fa;
+}

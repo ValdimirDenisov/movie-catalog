@@ -1,0 +1,180 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "Тихая гавань",
+      "director": "Анна Северова",
+      "genre": "drama",
+      "year": 2019,
+      "duration": 118,
+      "watched": true,
+      "watchedAt": "2024-03-12",
+      "rating": 8,
+      "description": "Смотритель маяка на северном острове принимает у себя случайных путников, застигнутых штормом."
+    },
+    {
+      "id": 2,
+      "title": "Орбита-7",
+      "director": "Игорь Ланской",
+      "genre": "scifi",
+      "year": 2023,
+      "duration": 142,
+      "watched": true,
+      "watchedAt": "2024-11-02",
+      "rating": 9,
+      "description": "Экипаж исследовательской станции теряет связь с Землёй и пытается понять, кто посылает сигналы с соседней орбиты."
+    },
+    {
+      "id": 3,
+      "title": "Кот в командировке",
+      "director": "Мария Птицына",
+      "genre": "animation",
+      "year": 2021,
+      "duration": 86,
+      "watched": true,
+      "watchedAt": "2025-01-05",
+      "rating": 7,
+      "description": "Домашний кот случайно уезжает в чемодане хозяина на другой конец страны."
+    },
+    {
+      "id": 4,
+      "title": "Последний рейс",
+      "director": "Олег Варламов",
+      "genre": "thriller",
+      "year": 2018,
+      "duration": 104,
+      "watched": false,
+      "watchedAt": null,
+      "rating": null,
+      "description": "Ночной поезд, двенадцать пассажиров и пропавший портфель с документами."
+    },
+    {
+      "id": 5,
+      "title": "Смех сквозь снег",
+      "director": "Дина Карпова",
+      "genre": "comedy",
+      "year": 2022,
+      "duration": 95,
+      "watched": true,
+      "watchedAt": "2025-02-14",
+      "rating": 6,
+      "description": "Три брата пытаются вовремя доставить новогоднюю ёлку бабушке в горную деревню."
+    },
+    {
+      "id": 6,
+      "title": "Песчаная карта",
+      "director": "Тимур Абенов",
+      "genre": "adventure",
+      "year": 2020,
+      "duration": 131,
+      "watched": false,
+      "watchedAt": null,
+      "rating": null,
+      "description": "Студентка-картограф находит старую карту и отправляется в экспедицию через пустыню."
+    },
+    {
+      "id": 7,
+      "title": "Голоса степи",
+      "director": "Айгерим Сапарова",
+      "genre": "documentary",
+      "year": 2017,
+      "duration": 78,
+      "watched": true,
+      "watchedAt": "2023-09-20",
+      "rating": 8,
+      "description": "Документальная история о кочевых маршрутах и людях, которые сохраняют традиции."
+    },
+    {
+      "id": 8,
+      "title": "Дом на холме",
+      "director": "Олег Варламов",
+      "genre": "horror",
+      "year": 2015,
+      "duration": 99,
+      "watched": true,
+      "watchedAt": "2022-10-31",
+      "rating": 5,
+      "description": "Семья переезжает в старый дом, где по ночам сами собой включаются радиоприёмники."
+    },
+    {
+      "id": 9,
+      "title": "Город без теней",
+      "director": "Игорь Ланской",
+      "genre": "scifi",
+      "year": 2025,
+      "duration": 127,
+      "watched": false,
+      "watchedAt": null,
+      "rating": null,
+      "description": "В городе будущего никогда не наступает ночь — пока однажды не гаснет искусственное солнце."
+    },
+    {
+      "id": 10,
+      "title": "Учитель музыки",
+      "director": "Анна Северова",
+      "genre": "drama",
+      "year": 2016,
+      "duration": 112,
+      "watched": true,
+      "watchedAt": "2023-04-08",
+      "rating": 9,
+      "description": "Пожилой музыкант соглашается подготовить сельский хор к областному конкурсу."
+    },
+    {
+      "id": 11,
+      "title": "Большой переполох",
+      "director": "Дина Карпова",
+      "genre": "comedy",
+      "year": 2024,
+      "duration": 91,
+      "watched": false,
+      "watchedAt": null,
+      "rating": null,
+      "description": "Свадебный организатор должен провести две свадьбы в одном зале в один и тот же вечер."
+    },
+    {
+      "id": 12,
+      "title": "Ледяной перевал",
+      "director": "Тимур Абенов",
+      "genre": "adventure",
+      "year": 2014,
+      "duration": 137,
+      "watched": true,
+      "watchedAt": "2021-12-27",
+      "rating": 7,
+      "description": "Спасатели ищут группу альпинистов, пропавшую на перевале во время бурана."
+    },
+    {
+      "id": 13,
+      "title": "Шифр",
+      "director": "Роман Ветров",
+      "genre": "thriller",
+      "year": 2023,
+      "duration": 115,
+      "watched": true,
+      "watchedAt": "2025-06-17",
+      "rating": 8,
+      "description": "Программист обнаруживает в чужом коде сообщение, адресованное лично ему."
+    },
+    {
+      "id": 14,
+      "title": "Сказки старого леса",
+      "director": "Мария Птицына",
+      "genre": "animation",
+      "year": 2012,
+      "duration": 74,
+      "watched": false,
+      "watchedAt": null,
+      "rating": null,
+      "description": "Сборник коротких историй о лесных жителях для всей семьи."
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "admin123",
+      "name": "Учебный администратор"
+    }
+  ]
+}
